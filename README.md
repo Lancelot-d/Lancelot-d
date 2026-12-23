@@ -1,4 +1,4 @@
-# Hi, I'm Lancelot Domart 👋
+# Hi, I'm Lancelot Domart
 
 **Software Developer.**
 
